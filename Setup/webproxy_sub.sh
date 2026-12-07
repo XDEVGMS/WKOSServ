@@ -67,7 +67,7 @@ fi
 if [[ "$OS_RAW" == *"mingw"* ]] || [[ "$OS_RAW" == *"cygwin"* ]] || [[ "$OS_RAW" == *"windows"* ]]; then
   # Windows target
   output_name="webproxy.exe"
-  download_url="https://github.com/XDEVGMS/WKOSServ/releases/download/Subservices-WKOS/webproxy_windows_windows_${arch}.exe"
+  download_url="https://github.com/XDEVGMS/WKOSServ/releases/download/Subservices-WKOS/webproxy_windows_${arch}.exe"
 else
   # Linux / Unix target
   output_name="webproxy_linux_${target}"
