@@ -67,7 +67,7 @@ fi
 if [[ "$OS_RAW" == *"mingw"* ]] || [[ "$OS_RAW" == *"cygwin"* ]] || [[ "$OS_RAW" == *"windows"* ]]; then
   # Windows target
   output_name="torrenta.exe"
-  download_url="https://github.com/XDEVGMS/WKOSServ/releases/download/Subservices-WKOS/torrenta_windows_windows_${arch}.exe"
+  download_url="https://github.com/XDEVGMS/WKOSServ/releases/download/Subservices-WKOS/torrenta_windows_${arch}.exe"
 else
   # Linux / Unix target
   output_name="torrenta_linux_${target}"
