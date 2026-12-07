@@ -71,7 +71,7 @@ if [[ "$OS_RAW" == *"mingw"* ]] || [[ "$OS_RAW" == *"cygwin"* ]] || [[ "$OS_RAW"
 else
   # Linux / Unix target
   output_name="torrenta_linux_${target}"
-  download_url="https://github.com/XDEVGMS/WKOSServ/releases/download/Subservices-WKOS/torrenta_linux_linux_${arch}"
+  download_url="https://github.com/XDEVGMS/WKOSServ/releases/download/Subservices-WKOS/torrenta_linux_${arch}"
 fi
 
 # Download the WebProxy binary with the dynamic name
